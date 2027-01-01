@@ -1,0 +1,29 @@
+{
+  "name": "telegram-commerce-starter",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test:e2e": "playwright test --grep-invert @screenshots && playwright test --config playwright.manual.config.ts",
+    "test:e2e:manual": "playwright test --config playwright.manual.config.ts",
+    "screenshots": "playwright test --grep @screenshots",
+    "lint": "uv run ruff check backend && vue-tsc --noEmit",
+    "assets": "PYTHONPATH=backend uv run python scripts/generate_product_assets.py",
+    "benchmark": "uv run python scripts/benchmark.py"
+  },
+  "dependencies": {
+    "pinia": "2.3.0",
+    "vue": "3.5.48",
+    "vue-router": "4.5.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@vitejs/plugin-vue": "5.2.1",
+    "typescript": "5.7.2",
+    "vite": "6.4.6",
+    "vue-tsc": "3.4.5"
+  }
+}

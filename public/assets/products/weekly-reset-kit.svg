@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+<title id="title">Weekly Reset Kit synthetic vector illustration</title>
+<desc id="desc">Original product-specific geometric artwork created for the demonstration catalog.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fce7f3"/><stop offset="1" stop-color="#f8fafc"/></linearGradient></defs>
+<rect width="640" height="480" rx="28" fill="url(#bg)"/>
+<circle cx="510" cy="92" r="120" fill="#ffffff" opacity=".42"/>
+<circle cx="110" cy="390" r="74" fill="#0f172a" opacity=".08"/>
+<g transform="translate(320 250) scale(1) translate(-320 -250)"><g transform="rotate(-4 320 250)">
+<path d="M185 190h270l-35 190H220z" fill="#fff" stroke="#0f172a" stroke-opacity=".22" stroke-width="5"/>
+<path d="M235 190q0-95 85-95t85 95" fill="none" stroke="#0f172a" stroke-width="16"/>
+<rect x="245" y="235" width="150" height="85" rx="16" fill="#fce7f3"/>
+<path d="M270 265h100M270 290h70" stroke="#be185d" stroke-width="10" stroke-linecap="round"/>
+<circle cx="220" cy="170" r="28" fill="#2563eb"/><circle cx="420" cy="170" r="28" fill="#f59e0b"/>
+</g></g>
+<text x="36" y="52" fill="#0f172a" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Weekly Reset Kit</text>
+<text x="36" y="452" fill="#0f172a" opacity=".55" font-family="system-ui, sans-serif" font-size="14" letter-spacing="2">SYNTHETIC / VECTOR EDITION 10</text>
+</svg>
