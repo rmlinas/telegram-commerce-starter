@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+<title id="title">Desk Lamp synthetic vector illustration</title>
+<desc id="desc">Original product-specific geometric artwork created for the demonstration catalog.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fef9c3"/><stop offset="1" stop-color="#f8fafc"/></linearGradient></defs>
+<rect width="640" height="480" rx="28" fill="url(#bg)"/>
+<circle cx="510" cy="92" r="120" fill="#ffffff" opacity=".42"/>
+<circle cx="110" cy="390" r="74" fill="#0f172a" opacity=".08"/>
+<g transform="translate(320 250) scale(1) translate(-320 -250)"><g>
+<path d="M230 390h180M320 390V235" stroke="#0f172a" stroke-width="22" stroke-linecap="round"/>
+<path d="M320 245L410 120" stroke="#0f172a" stroke-width="20" stroke-linecap="round"/>
+<path d="M365 105h130l-35 105H400z" fill="#f59e0b" stroke="#0f172a" stroke-opacity=".2" stroke-width="5"/>
+<path d="M405 225l-35 95M445 225l35 95M425 235v105" stroke="#f59e0b" stroke-width="10" stroke-linecap="round" opacity=".65"/>
+<circle cx="320" cy="390" r="35" fill="#2563eb"/>
+</g></g>
+<text x="36" y="52" fill="#0f172a" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Desk Lamp</text>
+<text x="36" y="452" fill="#0f172a" opacity=".55" font-family="system-ui, sans-serif" font-size="14" letter-spacing="2">SYNTHETIC / VECTOR EDITION 9</text>
+</svg>

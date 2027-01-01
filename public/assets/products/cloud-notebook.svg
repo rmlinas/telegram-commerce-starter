@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+<title id="title">Cloud Notebook synthetic vector illustration</title>
+<desc id="desc">Original product-specific geometric artwork created for the demonstration catalog.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dbeafe"/><stop offset="1" stop-color="#f8fafc"/></linearGradient></defs>
+<rect width="640" height="480" rx="28" fill="url(#bg)"/>
+<circle cx="510" cy="92" r="120" fill="#ffffff" opacity=".42"/>
+<circle cx="110" cy="390" r="74" fill="#0f172a" opacity=".08"/>
+<g transform="translate(320 250) scale(1) translate(-320 -250)"><g transform="rotate(-8 320 250)">
+<rect x="180" y="105" width="280" height="280" rx="24" fill="#fff" stroke="#0f172a" stroke-opacity=".2" stroke-width="5"/>
+<rect x="205" y="135" width="230" height="220" rx="12" fill="#dbeafe"/>
+<path d="M240 135v220M270 170h125M270 205h125M270 240h95M270 275h125M270 310h80" stroke="#2563eb" stroke-width="9" stroke-linecap="round" opacity=".72"/>
+<circle cx="225" cy="170" r="7" fill="#0f172a"/><circle cx="225" cy="210" r="7" fill="#0f172a"/><circle cx="225" cy="250" r="7" fill="#0f172a"/>
+</g></g>
+<text x="36" y="52" fill="#0f172a" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Cloud Notebook</text>
+<text x="36" y="452" fill="#0f172a" opacity=".55" font-family="system-ui, sans-serif" font-size="14" letter-spacing="2">SYNTHETIC / VECTOR EDITION 1</text>
+</svg>

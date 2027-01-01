@@ -1,0 +1,91 @@
+{
+  "browser_bundle": [
+    {
+      "bytes": 167407,
+      "file": "index-BZX4H7uo.js",
+      "gzip_bytes": 57126
+    },
+    {
+      "bytes": 13821,
+      "file": "index-CW-t0H88.css",
+      "gzip_bytes": 3388
+    }
+  ],
+  "concurrent_sqlite_reads": {
+    "operations": 32,
+    "p50_ms": 5.82,
+    "p95_ms": 15.61,
+    "workers": 8
+  },
+  "endpoints": {
+    "buyer_orders": {
+      "cold_ms": 7.65,
+      "cold_queries": 9,
+      "warm_p50_ms": 7.83,
+      "warm_p95_ms": 12.68,
+      "warm_queries": 9.0
+    },
+    "catalog": {
+      "cold_ms": 5.66,
+      "cold_queries": 2,
+      "warm_p50_ms": 4.54,
+      "warm_p95_ms": 6.62,
+      "warm_queries": 2.0
+    },
+    "merchant_export": {
+      "cold_ms": 7.81,
+      "cold_queries": 8,
+      "warm_p50_ms": 5.79,
+      "warm_p95_ms": 9.04,
+      "warm_queries": 8.0
+    },
+    "merchant_orders": {
+      "cold_ms": 5.76,
+      "cold_queries": 7,
+      "warm_p50_ms": 6.63,
+      "warm_p95_ms": 9.07,
+      "warm_queries": 7.0
+    },
+    "merchant_products": {
+      "cold_ms": 8.57,
+      "cold_queries": 9,
+      "warm_p50_ms": 7.07,
+      "warm_p95_ms": 10.64,
+      "warm_queries": 9.0
+    },
+    "product_detail": {
+      "cold_ms": 8.33,
+      "cold_queries": 5,
+      "warm_p50_ms": 5.26,
+      "warm_p95_ms": 6.88,
+      "warm_queries": 5.0
+    }
+  },
+  "environment": "synthetic local SQLite and TestClient; not a production benchmark",
+  "phase1_baseline": {
+    "endpoints": {
+      "buyer_orders": {
+        "cold_ms": 7.15,
+        "cold_queries": 5,
+        "warm_p50_ms": 7.29,
+        "warm_p95_ms": 8.6,
+        "warm_queries": 5
+      },
+      "catalog": {
+        "cold_ms": 5.0,
+        "cold_queries": 1,
+        "warm_p50_ms": 4.66,
+        "warm_p95_ms": 4.85,
+        "warm_queries": 1
+      },
+      "product_detail": {
+        "cold_ms": 4.99,
+        "cold_queries": 9,
+        "warm_p50_ms": 6.23,
+        "warm_p95_ms": 9.29,
+        "warm_queries": 9
+      }
+    },
+    "environment": "phase 1 synthetic local SQLite and TestClient"
+  }
+}
